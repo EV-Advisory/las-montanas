@@ -7,6 +7,7 @@ NODE_OPTIONS = "--max_old_space_size=4096"
 SHARP_MEMORY_ALLOCATION = "512"
 SHARP_CONCURRENCY = "1"
 NODE_ENV = "production"
+NODE_VERSION = "22"
 
 [context.production.environment]
 HUGO_VERSION = "0.136.0"
